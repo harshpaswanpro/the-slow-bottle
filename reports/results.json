@@ -1,0 +1,174 @@
+{
+ "plans": {
+  "one": {
+   "days": 68.3,
+   "late": 27.2,
+   "spent": 62.2,
+   "unused": 0.0,
+   "total": 267.1,
+   "early": 0.0
+  },
+  "all": {
+   "days": 50.8,
+   "late": 15.1,
+   "spent": 104.5,
+   "unused": 42.3,
+   "total": 256.8,
+   "early": 8.0
+  },
+  "slow": {
+   "days": 57.4,
+   "late": 18.5,
+   "spent": 82.5,
+   "unused": 20.3,
+   "total": 254.6,
+   "early": 1.8
+  },
+  "best": {
+   "days": 55.3,
+   "late": 18.4,
+   "spent": 78.2,
+   "unused": 16.0,
+   "total": 244.1,
+   "early": 3.7
+  }
+ },
+ "cost_of_a_day": {
+  "1.5": {
+   "one": {
+    "days": 68.3,
+    "late": 27.2,
+    "spent": 62.2,
+    "unused": 0.0,
+    "total": 164.7,
+    "early": 0.0
+   },
+   "all": {
+    "days": 50.8,
+    "late": 15.1,
+    "spent": 104.5,
+    "unused": 42.3,
+    "total": 180.6,
+    "early": 8.0
+   },
+   "slow": {
+    "days": 57.4,
+    "late": 18.5,
+    "spent": 82.5,
+    "unused": 20.3,
+    "total": 168.5,
+    "early": 1.8
+   },
+   "best": {
+    "days": 59.8,
+    "late": 21.2,
+    "spent": 68.5,
+    "unused": 6.3,
+    "total": 158.2,
+    "early": 1.7
+   }
+  },
+  "3": {
+   "one": {
+    "days": 68.3,
+    "late": 27.2,
+    "spent": 62.2,
+    "unused": 0.0,
+    "total": 267.1,
+    "early": 0.0
+   },
+   "all": {
+    "days": 50.8,
+    "late": 15.1,
+    "spent": 104.5,
+    "unused": 42.3,
+    "total": 256.8,
+    "early": 8.0
+   },
+   "slow": {
+    "days": 57.4,
+    "late": 18.5,
+    "spent": 82.5,
+    "unused": 20.3,
+    "total": 254.6,
+    "early": 1.8
+   },
+   "best": {
+    "days": 55.3,
+    "late": 18.4,
+    "spent": 78.2,
+    "unused": 16.0,
+    "total": 244.1,
+    "early": 3.7
+   }
+  },
+  "6": {
+   "one": {
+    "days": 68.3,
+    "late": 27.2,
+    "spent": 62.2,
+    "unused": 0.0,
+    "total": 472.1,
+    "early": 0.0
+   },
+   "all": {
+    "days": 50.8,
+    "late": 15.1,
+    "spent": 104.5,
+    "unused": 42.3,
+    "total": 409.1,
+    "early": 8.0
+   },
+   "slow": {
+    "days": 57.4,
+    "late": 18.5,
+    "spent": 82.5,
+    "unused": 20.3,
+    "total": 426.7,
+    "early": 1.8
+   },
+   "best": {
+    "days": 52.1,
+    "late": 16.2,
+    "spent": 92.0,
+    "unused": 29.8,
+    "total": 404.4,
+    "early": 5.8
+   }
+  },
+  "12": {
+   "one": {
+    "days": 68.3,
+    "late": 27.2,
+    "spent": 62.2,
+    "unused": 0.0,
+    "total": 882.1,
+    "early": 0.0
+   },
+   "all": {
+    "days": 50.8,
+    "late": 15.1,
+    "spent": 104.5,
+    "unused": 42.3,
+    "total": 713.8,
+    "early": 8.0
+   },
+   "slow": {
+    "days": 57.4,
+    "late": 18.5,
+    "spent": 82.5,
+    "unused": 20.3,
+    "total": 770.8,
+    "early": 1.8
+   },
+   "best": {
+    "days": 50.9,
+    "late": 15.3,
+    "spent": 101.0,
+    "unused": 38.9,
+    "total": 712.1,
+    "early": 7.1
+   }
+  }
+ }
+}

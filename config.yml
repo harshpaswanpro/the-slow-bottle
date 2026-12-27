@@ -1,0 +1,19 @@
+# A lab must make a new molecule. It has three possible routes and does not know which one works.
+# Every route needs four chemicals. One slow bottle can stop the whole project.
+routes: 3
+bottles: 4            # special chemicals for each route
+works: [[0.35, 0.65], [0.3, 0.55], [0.25, 0.5]]   # chance that a route works: best, second, third
+kinds:                # share of bottles, delivery days, price in thousand rupees
+  local:   {share: 0.45, days: [2, 5],   price: [1, 8]}
+  normal:  {share: 0.33, days: [7, 14],  price: [2, 25]}
+  import:  {share: 0.22, days: [21, 42], price: [3, 60]}
+work: [6, 12]         # days in the lab for one route
+redo: 45              # days for a new idea if all three routes fail
+day: 3                # cost of one day of waiting, thousand rupees (the team has other work too)
+slow: 14              # "slow" means more delivery days than this
+projects: 20000
+plans:
+  one: {name: "One route at a time"}
+  all: {name: "Everything for all routes on day one"}
+  slow: {name: "Only the slow bottles of the other routes on day one"}
+  best: {name: "The bottles that are worth it, by chance, delay and price"}
